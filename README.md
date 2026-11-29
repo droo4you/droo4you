@@ -6,7 +6,7 @@ I build with AI coding agents. They write most of the code; I lead the branding,
 
 My taste comes from a lifetime of games, art, internet culture and paying attention to people. That shows up in the humor, the references, the way a character moves, and the small details I keep coming back to.
 
-I'm looking for work in **partnerships & community relations, community management, or events & operations.** I'd love to hear from teams hiring in those areas, especially in gaming, consumer products and web3.
+I'm looking for work in **partnerships & community relations, community management, or events & operations.** I'd love to hear from teams hiring in those areas, especially in gaming, consumer products and crypto.
 
 [Enter the memory card](https://droober.me/) · [Get in touch](mailto:droober.business@gmail.com)
 
