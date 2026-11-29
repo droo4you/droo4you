@@ -2,7 +2,9 @@
 
 The internet should be fun. I make games, interactive websites and things for people I care about.
 
-I work with AI coding agents to build them. I bring the ideas, product direction, characters and playtesting, then keep working through what breaks or feels off.
+I build with AI coding agents. They write most of the code; I lead the branding, characters, visual direction, game rules and product decisions. I get specific about how things should look, sound and feel, then playtest and work through the details until they land.
+
+My taste comes from a lifetime of games, art, internet culture and paying attention to people. That shows up in the humor, the references, the way a character moves, and the small details I keep coming back to.
 
 [Enter the memory card](https://droober.me/) · [Get in touch](mailto:droober.business@gmail.com)
 
@@ -20,6 +22,6 @@ I work with AI coding agents to build them. I bring the ideas, product direction
 
 Start with someone or something I care about. Build a playable version. Get feedback. Fix it. Repeat.
 
-You can inspect [Token Arcade's build decisions](https://github.com/droo4you/token-arcade/blob/main/docs/HOW_ITS_BUILT.md), its tests and the changes behind each release. The repositories include substantial AI-generated code; I own the direction and the decisions about what ships.
+You can inspect [Token Arcade's build decisions](https://github.com/droo4you/token-arcade/blob/main/docs/HOW_ITS_BUILT.md), its tests and the changes behind each release.
 
 My background spans banking, family housing services, hospitality and education. I'm interested in partnerships, community and operations roles where understanding people and making things happen belong in the same job.
