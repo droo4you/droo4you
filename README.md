@@ -6,6 +6,8 @@ I build with AI coding agents. They write most of the code; I lead the branding,
 
 My taste comes from a lifetime of games, art, internet culture and paying attention to people. That shows up in the humor, the references, the way a character moves, and the small details I keep coming back to.
 
+I'm looking for work in **partnerships & community relations, community management, or events & operations.** I'd love to hear from teams hiring in those areas, especially in gaming, consumer products and web3.
+
 [Enter the memory card](https://droober.me/) · [Get in touch](mailto:droober.business@gmail.com)
 
 ## A few things I've made
@@ -24,4 +26,4 @@ Start with someone or something I care about. Build a playable version. Get feed
 
 You can inspect [Token Arcade's build decisions](https://github.com/droo4you/token-arcade/blob/main/docs/HOW_ITS_BUILT.md), its tests and the changes behind each release.
 
-My background spans banking, family housing services, hospitality and education. I'm interested in partnerships, community and operations roles where understanding people and making things happen belong in the same job.
+My background spans banking, family housing services, hospitality and education. I've worked with families, customers, artists and community partners, coordinating events and keeping day-to-day operations moving.
